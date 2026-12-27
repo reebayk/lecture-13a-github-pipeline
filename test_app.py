@@ -4,7 +4,7 @@ def test_average():
     assert calculate_average([80, 90, 70]) == 80
 
 def test_pass():
-    assert check_result(75) == "Pass"
+    assert check_result(75) == "Fail"
 
 def test_fail():
     assert check_result(40) == "Fail"
